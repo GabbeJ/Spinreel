@@ -1,0 +1,6 @@
+{
+  "name": "SpinReel",
+  "description": "Discover and play random YouTube music videos across genres and decades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
